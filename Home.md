@@ -1,6 +1,6 @@
 Welcome to the stm8_tests wiki!
 
-These are some test programs that I used to verify the library functions. You can use them to get something working on your boards, modify them to suit your needs, or just see how to use the library functions.
+These are some test programs that I used to verify the [stm8_libs](https://github.com/unfrozen/stm8_libs) library functions. You can use them to get something working on your boards, modify them to suit your needs, or just see how to use the library functions.
 
 Each one makes a complete program, ready to program in your STM8 board.
 
