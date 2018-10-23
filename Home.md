@@ -1,0 +1,11 @@
+Welcome to the stm8_tests wiki!
+
+These are some test programs that I used to verify the library functions. You can use them to get something working on your boards, modify them to suit your needs, or just see how to use the library functions.
+
+Each one makes a complete program, ready to program in your STM8 board.
+
+test_flash.c    Write pattern to Flash memory, verify, erase blocks.
+test_max7219.c  Display various things on the LED segments or matrix.
+test_tm1638.c   Display words on the LED segments.
+test_keypad.c   Get key presses and output to the UART.
+test_pwm.c      Control two servos or output PWM.
