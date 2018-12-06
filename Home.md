@@ -9,3 +9,4 @@ Each one makes a complete program, ready to program in your STM8 board.
 * test_tm1638.c   Display words on the LED segments.
 * test_keypad.c   Get key presses and output to the UART.
 * test_pwm.c      Control two servos or output PWM.
+* test_ping.c     Control one to three HC-SR04 ultrasonic rangefinders, get distance(s).
