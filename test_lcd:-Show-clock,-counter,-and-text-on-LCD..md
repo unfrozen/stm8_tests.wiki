@@ -1,0 +1,3 @@
+This is a very simple test for your LCD and the library code. The first line shows a simulated wall clock, an incrementing counter, and if your LCD is 20 wide, the digits "67890". The second line shows a rotating sequence of ASCII characters, starting with 'A'. The third and fourth lines (if your LCD has them) show static text.
+
+Be sure to follow the wiring instructions in lib_lcd.c and wire *W (pin 5 on the LCD) low.
