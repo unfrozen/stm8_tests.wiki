@@ -12,3 +12,5 @@ This program uses my regular library header files and the lib_adc, lib_bindec, a
 
 You can find more detailed information in my wiki in the stm8s_libs section here:
 [lib_w1209 details](https://github.com/unfrozen/stm8_libs/wiki/lib_w1209:-Use-display,-keys,-relay,-and-probe-on-W1209-board.)
+
+You may contact me at richard@hodges.org and I am available for embedded projects.
