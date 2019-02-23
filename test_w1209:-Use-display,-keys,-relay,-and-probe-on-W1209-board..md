@@ -10,4 +10,5 @@ This test/example program lets you try out the board in three different ways. Th
 ```
 This program uses my regular library header files and the lib_adc, lib_bindec, and lib_clock libraries.
 
-You can find more detailed information in my wiki in the stm8s_libs section.
+You can find more detailed information in my wiki in the stm8s_libs section here:
+[lib_w1209 details](https://github.com/unfrozen/stm8_libs/wiki/lib_w1209:-Use-display,-keys,-relay,-and-probe-on-W1209-board.)
