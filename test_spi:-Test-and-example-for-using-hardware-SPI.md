@@ -4,7 +4,7 @@ Three of the test cases are for testing transmit-only, receive-only, and transmi
 
 The fourth test case is sending data to an LED and keypad module with a TM1638 controller. The SPI speed is higher (1mhz), the data is least significant bit (LSB) first, and uses one bi-directional pin for input and output. The test loop sends a command to the tm1638 to read the keypad, then receives the keypad data. This was verified with UART messages and the oscilloscope.
 
-Each SPI configuration has its own SPI context structure, and the library switches configuration as needed for the current device. NOTE: When switching between devices, you may need to call spi_config(SPI_CTX *spi_context) before asserting the device's *enable pin. The SPI library does not assert *enable, your code needs to do that before starting an SPI transaction. This example code shows how to do this.
+Each SPI configuration has its own SPI context structure, and the library switches configuration as needed for the current device. NOTE: When switching between devices, you may need to call ```c spi_config(SPI_CTX *spi_context) ``` before asserting the device's *enable pin. The SPI library does not assert *enable, your code needs to do that before starting an SPI transaction. This example code shows how to do this.
 ```c
 /*
  *  Chose the test to run.
