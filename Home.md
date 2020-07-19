@@ -10,4 +10,5 @@ Each one makes a complete program, ready to program in your STM8 board.
 * test_keypad.c   Get key presses and output to the UART.
 * test_pwm.c      Control two servos or output PWM.
 * test_ping.c     Control one to three HC-SR04 ultrasonic rangefinders, get distance(s).
+* test_spi.c      Test and example for using hardware SPI.
 * test_w1209.c    Use display, keys, relay, and temperature probe on W1209 board.
